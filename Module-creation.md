@@ -4,7 +4,7 @@
 
 ### With Composer
 
-#### The Package
+#### Initialisation
 Your module will be imported into Samurai with the help of [Composer](https://getcomposer.org/). So, your module must contain the composer.json and be importable with composer logic. For example, your package must be accessible via [Packagist](https://packagist.org/). See Composer for more information.
 ```
 $ composer init
